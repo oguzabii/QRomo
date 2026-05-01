@@ -1,0 +1,2 @@
+import type { Dictionary } from '../types';
+export default { common: { appName: 'Tischly', continue: 'Continuer' }, home: { title: 'Bienvenue sur Tischly', subtitle: 'Choisissez une option pour commencer.', tiles: { menu: 'Voir le menu', waiter: 'Appeler un serveur', pay: 'Payer l\'addition', offers: 'Offres & avantages', games: 'Jeux', recommendation: 'Suggestion du jour' } } } satisfies Dictionary;
